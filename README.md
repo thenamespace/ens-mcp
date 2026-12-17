@@ -260,7 +260,7 @@ For clients that only launch local servers:
 <details>
 <summary><b>Self-hosting</b></summary>
 
-Run the server yourself to pick the chain, your RPC and the toolsets. It needs Node.js 26 or later.
+Run the server yourself to pick the chain, your RPC and the toolsets. It needs Node.js 26.15.1 or later.
 
 ```bash
 npx -y @thenamespace/ens-mcp                         # stdio
