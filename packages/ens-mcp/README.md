@@ -22,7 +22,7 @@ https://ens-mcp.namespace.ninja/mcp
 claude mcp add --transport http ens https://ens-mcp.namespace.ninja/mcp
 ```
 
-Or run this package as a local server over stdio. It needs Node.js 26 or later:
+Or run this package as a local server over stdio. It needs Node.js 26.15.1 or later:
 
 ```json
 {
