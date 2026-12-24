@@ -231,8 +231,8 @@ catalogs:
       specifier: 7.0.2
       version: 7.0.2
     viem:
-      specifier: 2.57.20
-      version: 2.57.20
+      specifier: 2.58.14
+      version: 2.58.14
     vitest:
       specifier: 5.1.0
       version: 5.1.0
@@ -303,7 +303,7 @@ importers:
         version: 4.1.4(effect@4.1.4)(redis@6.3.1)
       '@ensforge/sdk':
         specifier: 'catalog:'
-        version: 1.2.0(effect@4.1.4)(viem@2.57.20(typescript@7.0.2))
+        version: 1.2.0(effect@4.1.4)(viem@2.58.14(typescript@7.0.2))
       effect:
         specifier: 'catalog:'
         version: 4.1.4
@@ -312,7 +312,7 @@ importers:
         version: 0.8.3
       viem:
         specifier: 'catalog:'
-        version: 2.57.20(typescript@7.0.2)
+        version: 2.58.14(typescript@7.0.2)
     devDependencies:
       '@ens-mcp/tools':
         specifier: workspace:*
@@ -328,7 +328,7 @@ importers:
         version: 4.1.4(effect@4.1.4)(vitest@5.1.0(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1)))
       '@ensforge/sdk':
         specifier: 'catalog:'
-        version: 1.2.0(effect@4.1.4)(viem@2.57.20(typescript@7.0.2))
+        version: 1.2.0(effect@4.1.4)(viem@2.58.14(typescript@7.0.2))
       '@thenamespace/ens-mcp':
         specifier: workspace:*
         version: link:../../packages/ens-mcp
@@ -343,7 +343,7 @@ importers:
         version: 0.8.3
       viem:
         specifier: 'catalog:'
-        version: 2.57.20(typescript@7.0.2)
+        version: 2.58.14(typescript@7.0.2)
 
   tools/cli:
     dependencies:
@@ -688,6 +688,9 @@ packages:
   '@noble/hashes@1.8.0':
     resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
     engines: {node: ^14.21.3 || >=16}
+
+  '@noble/post-quantum@0.4.1':
+    resolution: {integrity: sha512-TRXjvnY9jAFNWbxOx+pKt21BNsCEWKFjMbIKwdx9CQXBudDanpY20EfOcooV7DIsRS/+Mf8D8utpUPjfGrQ8fA==}
 
   '@oxc-project/types@0.156.0':
     resolution: {integrity: sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw==}
@@ -1830,11 +1833,14 @@ packages:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
-  ox@0.14.67:
-    resolution: {integrity: sha512-6v6UlwgsmiyTujZp0aVDuN8uIBAtl/QZadBADFRZ2zp1+CM9TqDzd+rPKJ5PYvWPlCvz8JvoO9dTr42+1PhBhA==}
+  ox@0.16.7:
+    resolution: {integrity: sha512-jBxtEv+XdXahtWG9J2Rb+kgqFixNY/d2WahAfOhqrMLQ59x9AazQkq8bsV3JbvY0YCiQIzHWiKS6pYn3tPKqyw==}
     peerDependencies:
+      fastslhdsa: ^0.1.0
       typescript: '>=5.4.0'
     peerDependenciesMeta:
+      fastslhdsa:
+        optional: true
       typescript:
         optional: true
 
@@ -2047,8 +2053,8 @@ packages:
     resolution: {integrity: sha512-u4J1hr6Y+C/hit34GwL3eIcUf3wngT8TlYUjK7tk0jxydKLAq3sYvifjdTDA6U3KCKRcQCQDGf/srjxfZF3l7g==}
     engines: {node: '>=18.12.0'}
 
-  viem@2.57.20:
-    resolution: {integrity: sha512-LSvREzKT7xFXpmxW2YFJ/OtcZRkSGLp5zywSgadBf0qQCeqh2+FxHHWyrS2zEG7ZfBWQQvk8HI1i4HPzSMD14g==}
+  viem@2.58.14:
+    resolution: {integrity: sha512-yPGwlHuYBa1cSAURpQ8wIvShpCkp3fvpoOHqk+WmoeS0xopckS9Jzu2GnJGeirD9v/rFw8Aro+v73+msz4RlMA==}
     peerDependencies:
       mppx: '>=0.17.0'
       typescript: '>=5.0.4'
@@ -2155,8 +2161,8 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  ws@8.21.0:
-    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
+  ws@8.23.0:
+    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -2167,8 +2173,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.23.0:
-    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -2561,19 +2567,19 @@ snapshots:
       '@multiformats/sha3': 4.0.0
       multiformats: 13.4.2
 
-  '@ensforge/contracts@1.2.0(viem@2.57.20(typescript@7.0.2))':
+  '@ensforge/contracts@1.2.0(viem@2.58.14(typescript@7.0.2))':
     dependencies:
-      viem: 2.57.20(typescript@7.0.2)
+      viem: 2.58.14(typescript@7.0.2)
 
-  '@ensforge/sdk@1.2.0(effect@4.1.4)(viem@2.57.20(typescript@7.0.2))':
+  '@ensforge/sdk@1.2.0(effect@4.1.4)(viem@2.58.14(typescript@7.0.2))':
     dependencies:
       '@ensdomains/address-encoder': 3.0.0
       '@ensdomains/content-hash': 3.2.0
-      '@ensforge/contracts': 1.2.0(viem@2.57.20(typescript@7.0.2))
+      '@ensforge/contracts': 1.2.0(viem@2.58.14(typescript@7.0.2))
       cborg: 7.0.0
       effect: 4.1.4
       fflate: 0.8.3
-      viem: 2.57.20(typescript@7.0.2)
+      viem: 2.58.14(typescript@7.0.2)
 
   '@jridgewell/resolve-uri@3.1.3': {}
 
@@ -2626,6 +2632,10 @@ snapshots:
       '@noble/hashes': 1.8.0
 
   '@noble/hashes@1.8.0': {}
+
+  '@noble/post-quantum@0.4.1':
+    dependencies:
+      '@noble/hashes': 1.8.0
 
   '@oxc-project/types@0.156.0': {}
 
@@ -3166,9 +3176,9 @@ snapshots:
 
   is-plain-obj@4.1.0: {}
 
-  isows@1.0.7(ws@8.21.0):
+  isows@1.0.7(ws@8.23.1):
     dependencies:
-      ws: 8.21.0
+      ws: 8.23.1
 
   jiti@2.7.0: {}
 
@@ -3347,12 +3357,13 @@ snapshots:
 
   obug@3.0.0: {}
 
-  ox@0.14.67(typescript@7.0.2):
+  ox@0.16.7(typescript@7.0.2):
     dependencies:
       '@adraffy/ens-normalize': 1.11.1
       '@noble/ciphers': 1.3.0
       '@noble/curves': 1.9.1
       '@noble/hashes': 1.8.0
+      '@noble/post-quantum': 0.4.1
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
       abitype: 1.2.3(typescript@7.0.2)
@@ -3615,20 +3626,21 @@ snapshots:
 
   verkit@0.5.0: {}
 
-  viem@2.57.20(typescript@7.0.2):
+  viem@2.58.14(typescript@7.0.2):
     dependencies:
       '@noble/curves': 1.9.1
       '@noble/hashes': 1.8.0
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
       abitype: 1.2.3(typescript@7.0.2)
-      isows: 1.0.7(ws@8.21.0)
-      ox: 0.14.67(typescript@7.0.2)
-      ws: 8.21.0
+      isows: 1.0.7(ws@8.23.1)
+      ox: 0.16.7(typescript@7.0.2)
+      ws: 8.23.1
     optionalDependencies:
       typescript: 7.0.2
     transitivePeerDependencies:
       - bufferutil
+      - fastslhdsa
       - utf-8-validate
       - zod
 
@@ -3680,9 +3692,9 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.21.0: {}
-
   ws@8.23.0: {}
+
+  ws@8.23.1: {}
 
   y18n@5.0.8: {}
 
