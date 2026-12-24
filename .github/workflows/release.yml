@@ -40,7 +40,7 @@ jobs:
       - uses: ./.github/actions/setup
         with:
           ignore-scripts: "true"
-      - uses: changesets/action/select-mode@v2.1.2
+      - uses: changesets/action/select-mode@v2.2.0
         id: mode
       - name: Write the job summary
         env:
@@ -70,7 +70,7 @@ jobs:
         with:
           ignore-scripts: "true"
       # Commits through the GitHub API with the workflow token (signed by GitHub).
-      - uses: changesets/action/version@v2.1.2
+      - uses: changesets/action/version@v2.2.0
         with:
           script: pnpm release:version
           commit-message: "chore(release): version packages"
@@ -106,7 +106,7 @@ jobs:
       - run: pnpm check && pnpm pack:check
 
       # Packs the publish plan from the plan job; a dry run packs the versions made above.
-      - uses: changesets/action/pack@v2.1.2
+      - uses: changesets/action/pack@v2.2.0
         id: pack
         with:
           publish-plan-artifact-id: ${{ !inputs.dry-run && needs.plan.outputs.publish-plan-artifact-id || '' }}
@@ -140,7 +140,7 @@ jobs:
         with:
           ignore-scripts: "true"
       # Publishes the checked archives as they are: nothing is rebuilt.
-      - uses: changesets/action/publish@v2.1.2
+      - uses: changesets/action/publish@v2.2.0
         id: publish
         with:
           pack-dir-artifact-id: ${{ needs.prepare.outputs.pack-dir-artifact-id }}
